@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAPO로 바뀌었어요</title>
+<meta http-equiv="refresh" content="3;url=https://www.rapojob.co.kr/">
+<link rel="canonical" href="https://www.rapojob.co.kr/">
+<meta name="robots" content="noindex">
+<style>
+  :root { color-scheme: light dark; --bg:#F4F8FB; --card:#fff; --ink:#1F2A44; --sub:#5B6478; --pt:#2F6FDE; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#10151F; --card:#1A2230; --ink:#E8ECF4; --sub:#A3ACBD; --pt:#7FA8F0; } }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:16px;
+         background:var(--bg); color:var(--ink); font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; }
+  .card { width:100%; max-width:420px; background:var(--card); border-radius:20px; padding:32px 24px; text-align:center;
+          box-shadow:0 6px 24px rgba(0,0,0,.08); }
+  h1 { font-size:22px; margin:0 0 12px; word-break:keep-all; }
+  b { color:var(--pt); }
+  p { margin:0 0 20px; color:var(--sub); line-height:1.6; word-break:keep-all; }
+  a.go { display:block; padding:14px; border-radius:12px; background:var(--pt); color:#fff; text-decoration:none; font-weight:700; }
+  small { display:block; margin-top:14px; color:var(--sub); }
+</style>
+</head>
+<body>
+<main class="card">
+  <h1>POT JOB이 <b>RAPO</b>로 바뀌었어요</h1>
+  <p>공공·종합·대학병원 치료사 채용공고와 연봉 정보를 이제 새 주소에서 만나요.</p>
+  <a class="go" href="https://www.rapojob.co.kr/">www.rapojob.co.kr 로 가기</a>
+  <small>3초 뒤 자동으로 넘어가요</small>
+</main>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); }).catch(function () {});
+  }
+  setTimeout(function () { location.replace('https://www.rapojob.co.kr/'); }, 3000);
+</script>
+</body>
+</html>
